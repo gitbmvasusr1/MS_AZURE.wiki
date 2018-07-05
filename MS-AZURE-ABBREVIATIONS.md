@@ -1,7 +1,7 @@
 * LRS - Locally-Redundant storage
 * ZRS - Zone-redundant storage (only for block storage)
 * GRS - geo-redundant storage
-* RA-GRS - read-access GRD
+* RA-GRS - read-access GRS
 * CDN - content delivery network
 * SAS - Shared Access Signature
 * SSE - Storage Service Encryption
