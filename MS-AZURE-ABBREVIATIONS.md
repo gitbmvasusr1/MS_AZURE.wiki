@@ -4,10 +4,10 @@ MS Azure Storage Abbreviation
 * GRS - geo-redundant storage
 * RA-GRS - read-access GRD
 
- CDN - content delivery network
- SAS - Shared Access Signature
-SSE - Storage Service Encryption
-SSD - Solid State Drives
-VHD - Virtual Hard Disk
-SMB - Server Message Block
-CIFS - Common Internet File System
+* CDN - content delivery network
+* SAS - Shared Access Signature
+* SSE - Storage Service Encryption
+* SSD - Solid State Drives
+* VHD - Virtual Hard Disk
+* SMB - Server Message Block
+* CIFS - Common Internet File System
