@@ -1,1 +1,1 @@
-[MS Azure Portal](www.azure.com)
+[MS Azure Portal](https://www.azure.com)
