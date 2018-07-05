@@ -6,9 +6,7 @@ MS Azure Storage Abbreviation
 
 CDN - content delivery network
 SAS - Shared Access Signature
-
 SSE - Storage Service Encryption
-
 SSD - Solid State Drives
 VHD - Virtual Hard Disk
 SMB - Server Message Block
