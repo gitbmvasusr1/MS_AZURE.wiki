@@ -9,3 +9,4 @@
 * VHD - Virtual Hard Disk
 * SMB - Server Message Block
 * CIFS - Common Internet File System
+* OMS - Operations Management Suite
